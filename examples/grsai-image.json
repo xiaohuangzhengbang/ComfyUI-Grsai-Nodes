@@ -1,0 +1,239 @@
+{
+  "id": "0c83157d-556a-4d31-b009-0bb0e65f9481",
+  "revision": 0,
+  "last_node_id": 3,
+  "last_link_id": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GrsaiSubmitImageTask",
+      "pos": [
+        100,
+        120
+      ],
+      "size": [
+        450,
+        500
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GrsaiSubmitImageTask"
+      },
+      "inputs": [
+        {
+          "name": "图片1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片5",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图片9",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "任务ID",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        },
+        {
+          "name": "执行信息",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "",
+        "nano-banana-fast",
+        "一把鹅黄色折叠伞立在浅灰色台座上，伞面留有水珠。柔和侧光，干净的产品静物摄影，无文字。",
+        "auto",
+        "1K",
+        "自动"
+      ],
+      "widgets_values_named": {
+        "API密钥": "",
+        "模型": "nano-banana-fast",
+        "提示词": "一把鹅黄色折叠伞立在浅灰色台座上，伞面留有水珠。柔和侧光，干净的产品静物摄影，无文字。",
+        "图像比例": "auto",
+        "图像尺寸": "1K",
+        "质量": "自动"
+      },
+      "color": "#23354a"
+    },
+    {
+      "id": 2,
+      "type": "GrsaiDownloadImageResult",
+      "pos": [
+        656,
+        120
+      ],
+      "size": [
+        370,
+        230
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "GrsaiDownloadImageResult"
+      },
+      "inputs": [
+        {
+          "name": "任务ID",
+          "type": "STRING",
+          "widget": {
+            "name": "任务ID"
+          },
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "图片",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "执行信息",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "原始JSON",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "",
+        "",
+        120,
+        3,
+        true
+      ],
+      "widgets_values_named": {
+        "API密钥": "",
+        "任务ID": "",
+        "等待秒数": 120,
+        "轮询间隔": 3,
+        "下载后标记完成": true
+      },
+      "color": "#28433c"
+    },
+    {
+      "id": 3,
+      "type": "PreviewImage",
+      "pos": [
+        656,
+        440
+      ],
+      "size": [
+        370,
+        180
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "color": "#403853"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "STRING"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.11,
+      "offset": [
+        -7,
+        22
+      ]
+    },
+    "frontendVersion": "1.62.4"
+  },
+  "version": 0.4
+}
